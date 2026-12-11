@@ -1,95 +1,94 @@
 {
- "generated_utc": "2026-12-10 14:54",
+ "generated_utc": "2026-12-11 15:54",
  "status": "WASPADA",
- "quadrant": "Ketakutan stagflasi (yield naik, spread melebar)",
+ "quadrant": "Ketakutan resesi (yield turun/datar, spread melebar)",
  "curve_state": "Datar",
  "analysis": [
-  "HY spread 3.60% (5 hari +0.09 poin, 20 hari +0.30 poin) -> status WASPADA.",
-  "Kuadran: Ketakutan stagflasi (yield naik, spread melebar). Kombinasi paling berbahaya untuk aset berisiko: biaya uang naik sementara rasa takut kredit ikut naik.",
-  "Yield 10Y 5.01% (20 hari +0.15 poin).",
-  "Kurva 10Y-2Y 0.14% (Datar).",
-  "S&P 500: 20 hari -3.9%, -7.2% dari puncak 52 minggu.",
-  "VIX 20.7 (sedang).",
-  "Bitcoin: 20 hari -19.9%.",
-  "Korelasi 60 hari (perubahan yield 10Y vs return S&P 500): 0.30 -> yield naik cenderung bersamaan dengan saham naik."
+  "HY spread 3.76% (5 hari +0.28 poin, 20 hari +0.56 poin) -> status WASPADA.",
+  "Kuadran: Ketakutan resesi (yield turun/datar, spread melebar). Pasar mencari aman; aset berisiko cenderung tertekan.",
+  "Yield 10Y 4.92% (20 hari +0.04 poin).",
+  "Kurva 10Y-2Y 0.15% (Datar).",
+  "S&P 500: 20 hari -7.5%, -9.9% dari puncak 52 minggu.",
+  "VIX 26.2 (tinggi).",
+  "Bitcoin: 20 hari -19.6%.",
+  "Korelasi 60 hari (perubahan yield 10Y vs return S&P 500): 0.29 -> yield naik cenderung bersamaan dengan saham naik."
  ],
  "indicators": {
   "DGS10": {
    "label": "Yield US Treasury 10Y",
    "unit": "%",
-   "date": "2026-12-08",
-   "value": 5.01,
-   "d5": -0.04999999999999982,
-   "d20": 0.14999999999999947,
+   "date": "2026-12-09",
+   "value": 4.92,
+   "d5": -0.15000000000000036,
+   "d20": 0.040000000000000036,
    "pct20": null
   },
   "DGS2": {
    "label": "Yield US Treasury 2Y",
    "unit": "%",
-   "date": "2026-12-08",
-   "value": 4.83,
-   "d5": -0.009999999999999787,
-   "d20": 0.3200000000000003,
+   "date": "2026-12-09",
+   "value": 4.78,
+   "d5": -0.08000000000000007,
+   "d20": 0.22000000000000064,
    "pct20": null
   },
   "T10Y2Y": {
    "label": "Selisih 10Y-2Y",
    "unit": "%",
-   "date": "2026-12-09",
-   "value": 0.14,
-   "d5": -0.06999999999999998,
-   "d20": -0.18,
+   "date": "2026-12-10",
+   "value": 0.15,
+   "d5": -0.07,
+   "d20": -0.1,
    "pct20": null
   },
   "BAMLH0A0HYM2": {
    "label": "HY credit spread (OAS)",
    "unit": "%",
-   "date": "2026-12-08",
-   "value": 3.6,
-   "d5": 0.0900000000000003,
-   "d20": 0.30000000000000027,
+   "date": "2026-12-10",
+   "value": 3.76,
+   "d5": 0.2799999999999998,
+   "d20": 0.5599999999999996,
    "pct20": null
   },
   "BAMLC0A0CM": {
    "label": "IG credit spread (OAS)",
    "unit": "%",
-   "date": "2026-12-08",
-   "value": 0.95,
-   "d5": 0.0,
-   "d20": 0.04999999999999993,
+   "date": "2026-12-10",
+   "value": 0.97,
+   "d5": 0.039999999999999925,
+   "d20": 0.07999999999999996,
    "pct20": null
   },
   "SP500": {
    "label": "S&P 500",
    "unit": "pts",
-   "date": "2026-12-08",
-   "value": 7257.08,
-   "d5": -147.1199999999999,
-   "d20": -292.8599999999997,
-   "pct20": -3.878971223612371
+   "date": "2026-12-10",
+   "value": 7046.57,
+   "d5": -359.40999999999985,
+   "d20": -572.8100000000004,
+   "pct20": -7.5178032858316595
   },
   "VIXCLS": {
    "label": "VIX",
    "unit": "pts",
-   "date": "2026-12-09",
-   "value": 20.73,
-   "d5": 2.5199999999999996,
-   "d20": 3.240000000000002,
+   "date": "2026-12-10",
+   "value": 26.23,
+   "d5": 7.77,
+   "d20": 7.530000000000001,
    "pct20": null
   },
   "CBBTCUSD": {
    "label": "Bitcoin (Coinbase)",
    "unit": "USD",
-   "date": "2026-12-09",
-   "value": 49704.0,
-   "d5": 6680.529999999999,
-   "d20": -12313.68,
-   "pct20": -19.855112284109953
+   "date": "2026-12-10",
+   "value": 47324.78,
+   "d5": 934.2699999999968,
+   "d20": -11505.739999999998,
+   "pct20": -19.557433794567846
   }
  },
  "spark": {
   "DGS10": [
-   4.43,
    4.49,
    4.46,
    4.51,
@@ -208,10 +207,10 @@
    5.08,
    5.01,
    5.01,
-   5.01
+   5.01,
+   4.92
   ],
   "DGS2": [
-   4.05,
    4.2,
    4.19,
    4.24,
@@ -330,10 +329,10 @@
    4.86,
    4.79,
    4.79,
-   4.83
+   4.83,
+   4.78
   ],
   "T10Y2Y": [
-   0.29,
    0.27,
    0.27,
    0.34,
@@ -452,11 +451,10 @@
    0.22,
    0.22,
    0.18,
-   0.14
+   0.14,
+   0.15
   ],
   "BAMLH0A0HYM2": [
-   2.76,
-   2.78,
    2.83,
    2.8,
    2.75,
@@ -574,11 +572,11 @@
    3.48,
    3.55,
    3.63,
-   3.6
+   3.6,
+   3.65,
+   3.76
   ],
   "BAMLC0A0CM": [
-   0.75,
-   0.76,
    0.77,
    0.76,
    0.76,
@@ -696,11 +694,11 @@
    0.93,
    0.94,
    0.96,
-   0.95
+   0.95,
+   0.95,
+   0.97
   ],
   "SP500": [
-   7500.58,
-   7472.79,
    7365.46,
    7358.22,
    7357.49,
@@ -818,10 +816,11 @@
    7405.98,
    7297.07,
    7222.54,
-   7257.08
+   7257.08,
+   7258.07,
+   7046.57
   ],
   "VIXCLS": [
-   18.89,
    18.41,
    17.65,
    16.45,
@@ -940,10 +939,10 @@
    21.67,
    23.26,
    21.83,
-   20.73
+   20.73,
+   26.23
   ],
   "CBBTCUSD": [
-   63402.49,
    63387.81,
    62968.43,
    62999.01,
@@ -1062,7 +1061,8 @@
    47399.07,
    47283.62,
    50438.99,
-   49704.0
+   46884.03,
+   47324.78
   ]
  },
  "thresholds": {
